@@ -28,7 +28,9 @@ git branch - lista as branchs existentes
 
  git merge (nome da branch que vc quer mesclar com a main) - junta as alterações com a branch main, antes precisa ser feito o commit dentro da branch com as alterações, retornar a main e depois rodar o merge!
 
- 
+ git merge --abort - em caso de erro, devido a alterações comitadas em ambas as branchs, serve para abortar o merge permitindo corrigir.
+
+ git rebase - puxa as alterações de outras branchs para a sua, para continuar suas mudanças.
 
 # **CUIDADO**
 
